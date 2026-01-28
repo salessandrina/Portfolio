@@ -1,0 +1,164 @@
+/* ===== Design System ===== */
+:root {
+  --accent: #38bdf8;
+  --muted: #94a3b8;
+}
+
+/* ===== Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* ===== Base ===== */
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(56,189,248,0.15), transparent 40%),
+    radial-gradient(800px 400px at 90% 10%, rgba(99,102,241,0.12), transparent 40%),
+    #020617;
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+/* ===== Layout ===== */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+section {
+  position: relative;
+}
+
+section::after {
+  content: "";
+  display: block;
+  height: 1px;
+  margin-top: 60px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(148,163,184,0.25),
+    transparent
+  );
+}
+
+/* ===== Typography ===== */
+h1 {
+  font-size: 2.8rem;
+}
+
+.hero h1 {
+  text-shadow: 0 0 40px rgba(56,189,248,0.25);
+}
+
+h2 {
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+}
+
+.subtitle,
+.meta {
+  color: var(--muted);
+}
+
+.eyebrow,
+.tag,
+.process h4 {
+  color: var(--accent);
+}
+
+/* ===== Card ===== */
+.card {
+  background: rgba(2,6,23,0.85);
+  border: 1px solid rgba(148,163,184,0.15);
+  backdrop-filter: blur(6px);
+  border-radius: 16px;
+  padding: 28px;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 20px 40px rgba(56,189,248,0.15),
+    0 0 0 1px rgba(56,189,248,0.3);
+}
+
+/* ===== Buttons & Links ===== */
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #020617;
+  font-weight: 600;
+}
+
+.btn-outline {
+  display: inline-block;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+/* ===== Process ===== */
+.process {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+/* ===== Footer ===== */
+.footer {
+  text-align: center;
+  color: #64748b;
+  padding-top: 20px;
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  background: #25d366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  z-index: 999;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.whatsapp-float {
+  outline: 6px solid rgba(37, 211, 102, 0.15);
+}
+
+.whatsapp-float svg {
+  width: 34px;
+  height: 34px;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 18px 40px rgba(37,211,102,0.4);
+}
